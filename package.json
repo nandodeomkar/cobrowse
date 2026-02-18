@@ -1,0 +1,17 @@
+{
+    "name": "cobrowse",
+    "version": "1.0.0",
+    "description": "A Chromium-based co-browsing browser built with Electron",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev:server": "node server/index.js"
+    },
+    "dependencies": {
+        "socket.io-client": "^4.7.4",
+        "uuid": "^9.0.0"
+    },
+    "devDependencies": {
+        "electron": "^28.1.0"
+    }
+}
